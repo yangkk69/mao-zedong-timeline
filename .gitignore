@@ -1,0 +1,4 @@
+node_modules/
+*.pptx
+.claude/.stop_verification_state
+serve.js

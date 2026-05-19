@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>毛泽东 — 生平事迹</title>
+<style>
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{
+    font-family:"Microsoft YaHei","PingFang SC","Noto Sans SC",sans-serif;
+    background:#f5f0e8;color:#2c2416;line-height:1.8;
+  }
+
+  .hero{
+    background:linear-gradient(165deg,#8B1A1A 0%,#C41E3A 30%,#8B1A1A 70%,#5C1010 100%);
+    color:#fff;text-align:center;padding:3.5rem 1.5rem 3rem;
+    position:relative;overflow:hidden;
+  }
+  .hero::after{
+    content:"";position:absolute;bottom:-2px;left:0;right:0;height:40px;
+    background:#f5f0e8;clip-path:polygon(0 0,100% 0,50% 100%);
+  }
+  .hero-icon{
+    font-size:4rem;margin-bottom:.5rem;
+    filter:drop-shadow(0 2px 8px rgba(0,0,0,.3));
+  }
+  .hero h1{font-size:2.4rem;letter-spacing:.15em;margin-bottom:.3rem}
+  .hero .dates{font-size:1.1rem;color:rgba(255,255,255,.75);margin-bottom:1.5rem}
+  .hero .quote{
+    font-style:italic;font-size:.95rem;color:rgba(255,255,255,.65);
+    max-width:500px;margin:0 auto;line-height:1.7;
+  }
+  .hero .quote::before{content:"\201C"}
+  .hero .quote::after{content:"\201D"}
+
+  .intro{
+    max-width:680px;margin:3rem auto 2rem;padding:0 1.2rem;text-align:center;
+  }
+  .intro h2{font-size:1.5rem;color:#8B1A1A;margin-bottom:.8rem}
+  .intro p{color:#5c5040;font-size:.95rem;line-height:1.9}
+
+  /* ====== TIMELINE ====== */
+  .timeline{
+    max-width:700px;margin:0 auto 4rem;padding:0 1.2rem;position:relative;
+  }
+  .timeline::before{
+    content:"";position:absolute;left:40px;top:0;bottom:0;width:3px;
+    background:linear-gradient(to bottom,#C41E3A,#8B1A1A,#C41E3A,#8B1A1A);
+    border-radius:3px;
+  }
+
+  .event{
+    position:relative;padding-left:70px;margin-bottom:2.5rem;
+  }
+  .event:last-child{margin-bottom:0}
+
+  /* Year badge */
+  .event .dot{
+    position:absolute;left:31px;top:6px;
+    width:20px;height:20px;border-radius:50%;
+    background:#C41E3A;border:3px solid #f5f0e8;
+    box-shadow:0 0 0 2px #C41E3A;z-index:1;
+  }
+
+  .event-card{
+    background:#fff;border-radius:10px;overflow:hidden;
+    box-shadow:0 2px 12px rgba(0,0,0,.08);
+  }
+
+  /* Color block per event */
+  .event-card .ec-bar{
+    height:6px;
+  }
+
+  .event-card .ec-body{padding:1.2rem 1.3rem 1.3rem}
+
+  .event-card .ec-year{
+    display:inline-block;background:#8B1A1A;color:#fff;
+    font-size:.78rem;padding:.1rem .7rem;border-radius:3px;
+    letter-spacing:.06em;font-weight:700;margin-bottom:.5rem;
+  }
+  .event-card .ec-body h3{
+    font-size:1.15rem;color:#2c2416;margin-bottom:.4rem;
+  }
+  .event-card .ec-body p{
+    font-size:.9rem;color:#5c5040;line-height:1.85;
+  }
+
+  /* Alternating bar colors */
+  .bar-0{background:#C41E3A}.bar-1{background:#B85C1A}.bar-2{background:#C41E3A}
+  .bar-3{background:#8B1A6A}.bar-4{background:#C41E3A}.bar-5{background:#1A6A8B}
+  .bar-6{background:#C41E3A}.bar-7{background:#B85C1A}.bar-8{background:#C41E3A}
+  .bar-9{background:#8B1A6A}.bar-10{background:#C41E3A}.bar-11{background:#1A6A8B}
+
+  .footer{
+    background:#2c2416;color:#b0a898;text-align:center;
+    padding:2.5rem 1.5rem;margin-top:4rem;font-size:.85rem;
+  }
+  .footer .fq{color:#d4c8b0;max-width:500px;margin:0 auto 1rem;font-style:italic;line-height:1.7}
+
+  @media(max-width:520px){
+    .hero h1{font-size:1.8rem}
+    .hero-icon{font-size:3rem}
+    .event{padding-left:56px}
+    .timeline::before{left:28px}
+    .event .dot{left:19px;width:18px;height:18px;border-width:3px}
+    .event-card .ec-body{padding:1rem 1rem 1.1rem}
+    .event-card .ec-body p{font-size:.85rem}
+  }
+</style>
+</head>
+<body>
+
+<section class="hero">
+  <div class="hero-icon">★</div>
+  <h1>毛泽东</h1>
+  <div class="dates">1893.12.26 — 1976.09.09</div>
+  <p class="quote">星星之火，可以燎原。</p>
+</section>
+
+<section class="intro">
+  <h2>革命家 · 战略家 · 诗人</h2>
+  <p>
+    毛泽东，字润之，湖南湘潭人。伟大的马克思主义者，无产阶级革命家、战略家和理论家，
+    中国共产党、中国人民解放军和中华人民共和国的主要创立者。
+    从韶山冲的少年到天安门城楼上的开国领袖，他的一生深刻地改变了中国和世界的历史进程。
+  </p>
+</section>
+
+<section class="timeline">
+
+  <!-- 1893 -->
+  <div class="event">
+    <div class="dot"></div>
+    <div class="event-card">
+      <div class="ec-bar bar-0"></div>
+      <div class="ec-body">
+        <span class="ec-year">1893年</span>
+        <h3>诞生于湖南湘潭韶山冲</h3>
+        <p>1893年12月26日，毛泽东出生于湖南省湘潭县韶山冲一个农民家庭。父亲毛贻昌是富裕中农，母亲文七妹笃信佛教。幼年入私塾读四书五经，后考入湘乡东山高等小学堂，开始接触新学，阅读梁启超等维新派著作。少年毛泽东便展现出对底层民众苦难的深切同情和对社会不公的敏锐观察。</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- 1913-1918 -->
+  <div class="event">
+    <div class="dot"></div>
+    <div class="event-card">
+      <div class="ec-bar bar-1"></div>
+      <div class="ec-body">
+        <span class="ec-year">1913 — 1918年</span>
+        <h3>求学于湖南省立第一师范学校</h3>
+        <p>1913年考入湖南省立第四师范学校，次年并入第一师范学校，师从杨昌济、徐特立等名儒。在校期间博览群书，尤好哲学和历史，深受《新青年》杂志和陈独秀、李大钊思想的影响。1917年以"二十八画生"笔名发表《体育之研究》于《新青年》，是其最早公开发表的文章。期间与蔡和森、萧子升等人组织新民学会，探讨救国救民之路，提出"改造中国与世界"的宏大目标。注重社会实践，曾与同学徒步游历湖南五县，了解民间疾苦。</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- 1918-1920 -->
+  <div class="event">
+    <div class="dot"></div>
+    <div class="event-card">
+      <div class="ec-bar bar-2"></div>
+      <div class="ec-body">
+        <span class="ec-year">1918 — 1920年</span>
+        <h3>赴京任职与转向马克思主义</h3>
+        <p>1918年8月，毛泽东初次赴北京，经杨昌济介绍任北京大学图书馆助理员，在李大钊手下工作。在北大期间旁听课程，阅读大量进步书刊，接触到马克思主义学说。1919年五四运动爆发后回湖南，创办《湘江评论》并任主编，发表《民众的大联合》等文。1920年在上海见到陈独秀，深入研读《共产党宣言》等经典著作。同年冬，在长沙建立湖南共产主义小组，完成了从激进民主主义者到马克思主义者的转变。</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- 1921-1927 -->
+  <div class="event">
+    <div class="dot"></div>
+    <div class="event-card">
+      <div class="ec-bar bar-3"></div>
+      <div class="ec-body">
+        <span class="ec-year">1921 — 1927年</span>
+        <h3>建党初期与农民运动领袖</h3>
+        <p>1921年7月，毛泽东作为湖南代表出席中国共产党第一次全国代表大会，成为中国共产党创始人之一。此后任中共湘区委员会书记，领导长沙、安源等地工人运动。1925年回韶山养病期间，深入农村调查研究，敏锐地认识到农民问题是中国革命的根本问题。1926年发表《中国社会各阶级的分析》，提出"谁是我们的敌人，谁是我们的朋友，这个问题是革命的首要问题"。1927年发表《湖南农民运动考察报告》，热情讴歌农民运动是"好得很"而非"糟得很"，对农民革命作出了开创性的理论阐述。</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- 1927-1934 -->
+  <div class="event">
+    <div class="dot"></div>
+    <div class="event-card">
+      <div class="ec-bar bar-4"></div>
+      <div class="ec-body">
+        <span class="ec-year">1927 — 1934年</span>
+        <h3>秋收起义与井冈山道路</h3>
+        <p>1927年大革命失败后，毛泽东在"八七会议"上提出"枪杆子里出政权"的著名论断。9月领导秋收起义，受挫后果断放弃攻打长沙的计划，率部转向井冈山，创建第一个农村革命根据地。1928年与朱德、陈毅率领的南昌起义余部会师，组建红四军。在实践中提出"工农武装割据"思想，总结出"敌进我退、敌驻我扰、敌疲我打、敌退我追"的游击战争原则。1931年11月，中华苏维埃共和国临时中央政府成立，毛泽东当选主席。他开创的"农村包围城市，武装夺取政权"道路，为中国革命指明了方向。</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- 1934-1936 -->
+  <div class="event">
+    <div class="dot"></div>
+    <div class="event-card">
+      <div class="ec-bar bar-5"></div>
+      <div class="ec-body">
+        <span class="ec-year">1934 — 1936年</span>
+        <h3>长征与遵义会议</h3>
+        <p>1934年10月，由于第五次反"围剿"失败，中央红军被迫从江西瑞金出发实行战略转移。长征初期红军损失惨重，在危急关头，1935年1月的遵义会议确立了毛泽东在党和红军中的领导地位，这是中国共产党历史上生死攸关的转折点。此后在毛泽东指挥下，红军四渡赤水、巧渡金沙江、强渡大渡河、飞夺泸定桥，爬雪山过草地，于1935年10月到达陕北吴起镇，1936年10月三大主力会师甘肃会宁，历时两年的万里长征胜利结束。毛泽东写下"红军不怕远征难，万水千山只等闲"的雄浑诗篇。</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- 1936-1945 -->
+  <div class="event">
+    <div class="dot"></div>
+    <div class="event-card">
+      <div class="ec-bar bar-6"></div>
+      <div class="ec-body">
+        <span class="ec-year">1936 — 1945年</span>
+        <h3>延安时期与抗战理论</h3>
+        <p>红军到达陕北后，延安成为中共中央所在地和革命圣地。毛泽东利用相对稳定的环境系统总结中国革命的经验教训。1937年发表《实践论》《矛盾论》，奠定了党的马克思主义哲学理论基础。1938年发表《论持久战》，科学预见了抗日战争的三个阶段——战略防御、战略相持、战略反攻，极大地鼓舞了全国军民的抗战信心。1942年领导延安整风运动，反对主观主义、宗派主义和党八股。1945年中共七大召开，确立毛泽东思想为党的指导思想。这一时期毛泽东的理论创作达到高峰，为夺取全国胜利奠定了思想和组织基础。</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- 1945-1949 -->
+  <div class="event">
+    <div class="dot"></div>
+    <div class="event-card">
+      <div class="ec-bar bar-7"></div>
+      <div class="ec-body">
+        <span class="ec-year">1945 — 1949年</span>
+        <h3>解放战争与建立新中国</h3>
+        <p>抗日战争胜利后，1945年8月毛泽东赴重庆与蒋介石谈判，签订《双十协定》。内战全面爆发后，毛泽东坐镇西柏坡，指挥三大战役——辽沈战役、淮海战役和平津战役，歼灭国民党军主力。1949年3月召开的中共七届二中全会上，提出党的工作重心从乡村转移到城市。4月发布《向全国进军的命令》，百万雄师过大江。9月主持召开中国人民政治协商会议第一届全体会议，通过《共同纲领》。1949年10月1日，毛泽东在天安门城楼上庄严宣告："中华人民共和国中央人民政府今天成立了！"</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- 1949-1956 -->
+  <div class="event">
+    <div class="dot"></div>
+    <div class="event-card">
+      <div class="ec-bar bar-8"></div>
+      <div class="ec-body">
+        <span class="ec-year">1949 — 1956年</span>
+        <h3>建国初期与社会主义改造</h3>
+        <p>新中国成立后，毛泽东领导全国各族人民迅速医治战争创伤，完成土地改革，废除封建土地制度。1950年朝鲜战争爆发后，毅然作出抗美援朝、保家卫国的重大决策，中国人民志愿军赴朝参战，捍卫了国家安全。1954年主持制定第一部《中华人民共和国宪法》。1953年至1956年，领导完成对农业、手工业和资本主义工商业的社会主义改造，在中国确立了社会主义基本制度。1956年发表《论十大关系》，开始探索适合中国国情的社会主义建设道路，提出"百花齐放、百家争鸣"的方针。</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- 1957-1965 -->
+  <div class="event">
+    <div class="dot"></div>
+    <div class="event-card">
+      <div class="ec-bar bar-9"></div>
+      <div class="ec-body">
+        <span class="ec-year">1957 — 1965年</span>
+        <h3>社会主义建设探索</h3>
+        <p>1957年发表《关于正确处理人民内部矛盾的问题》，区分了敌我矛盾和人民内部矛盾。1958年发动"大跃进"和农村人民公社化运动。1959年庐山会议后，国民经济遭遇严重困难。1961年提出大兴调查研究之风，支持"调整、巩固、充实、提高"的八字方针，国民经济逐步恢复。1962年在七千人大会上作自我批评，承担了领导责任。1963年发动"农业学大寨"，1964年发出"工业学大庆"号召。这一时期中国成功爆炸了第一颗原子弹（1964年），打破了超级大国的核垄断。</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- 1966-1976 -->
+  <div class="event">
+    <div class="dot"></div>
+    <div class="event-card">
+      <div class="ec-bar bar-10"></div>
+      <div class="ec-body">
+        <span class="ec-year">1966 — 1976年</span>
+        <h3>"文化大革命"时期</h3>
+        <p>1966年5月，毛泽东发动"无产阶级文化大革命"。这场历时十年的政治运动给党、国家和各族人民带来了严重灾难。在这一时期，中国在外交领域取得了重大突破——1971年中华人民共和国恢复在联合国的一切合法权利，1972年美国总统尼克松访华，中美关系打开新局面。同年与日本实现邦交正常化。毛泽东提出的"三个世界"划分理论，为中国确立了在国际政治格局中的战略定位。</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Legacy -->
+  <div class="event">
+    <div class="dot"></div>
+    <div class="event-card">
+      <div class="ec-bar bar-11"></div>
+      <div class="ec-body">
+        <span class="ec-year">1976年9月9日</span>
+        <h3>与世长辞与历史遗产</h3>
+        <p>1976年9月9日零时十分，毛泽东因病在北京逝世，享年83岁。他是一个改变了中国历史进程和世界格局的伟人。他领导中国人民推翻了三座大山的压迫，建立了新中国，确立了社会主义制度，奠定了中国工业化和现代化的基础。他的诗词气势磅礴、气吞山河，《沁园春·雪》中的"俱往矣，数风流人物，还看今朝"已成为中华文化的经典。他的思想——毛泽东思想——被写入中国共产党党章和中华人民共和国宪法。他在理论和实践上的贡献，连同其晚年的错误，一起构成了他复杂而伟大的一生。</p>
+      </div>
+    </div>
+  </div>
+
+</section>
+
+<footer class="footer">
+  <p class="fq">"中国人民从此站起来了！"</p>
+  <p>— 1949年10月1日 · 北京天安门城楼 —</p>
+</footer>
+
+</body>
+</html>
